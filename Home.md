@@ -91,7 +91,7 @@ Contributions are welcome! To suggest improvements:
 
 ## License
 
-This repository is licensed under the [GPL-3.0 License](https://github.com/reddyapuru/e-book-code/blob/main/LICENSE). You are free to use, modify, and distribute the code as per the terms of this license.
+This repository is licensed under the [MIT License](https://github.com/reddyapuru/e-book-code/blob/main/LICENSE). You are free to use, modify, and distribute the code, provided that the original copyright notice and permission notice, attributed to A. Purushotham Reddy, are included in all copies or substantial portions of the software.
 
 * * *
 
