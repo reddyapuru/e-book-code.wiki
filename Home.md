@@ -30,19 +30,55 @@ Change to the repository directory:
 ```bash
 cd e-book-code
 ```
-### Prerequisites
+To effectively run the `textbook_graph.ipynb` notebook from the e-book-code repository, please ensure that you have the following prerequisites and dependencies installed.
 
+---
+
+## Prerequisites
+
+### 1. Python 3.8 or Above
+- **Download and Install:**  
+  Visit the [official Python website](https://www.python.org/downloads/) to download the latest version that is compatible with your operating system. Follow the installation instructions provided for your specific platform.
+
+### 2. Database Software
+Depending on the examples you wish to explore, install one of the following:
+- **MySQL:**  
+  - **Download:** Obtain the installer from the [MySQL official website](https://dev.mysql.com/downloads/).  
+  - **Installation Guide:** Follow the platform-specific instructions provided on the website.
+- **PostgreSQL:**  
+  - **Download:** Access the installer from the [PostgreSQL official website](https://www.postgresql.org/download/).  
+  - **Installation Guide:** Detailed installation steps are available for various operating systems.
+- **SQLite:**  
+  - **Download:** Download the appropriate tools from the [SQLite official website](https://www.sqlite.org/download.html).  
+  - **Installation Guide:** Refer to the instructions provided on the download page.
+
+### 3. Python Libraries
+After installing the prerequisites, you must install the required Python packages to run the notebook.
+
+---
 Ensure the following are installed to run the code examples:
 
 *   **Python 3.8 or above:** Download from the [official Python website](https://www.python.org/downloads/).
 *   **Database Software:** Install MySQL, PostgreSQL, or SQLite as specified in the e-book.
 *   **Python Libraries:** Install dependencies using the included `requirements.txt`:
 
+
 ```bash
 pip install -r requirements.txt
 ```
 * * *
+## Usage Instructions
 
+1.  **Open the Notebook:**  
+    Launch Jupyter Notebook or JupyterLab and open the `textbook_graph.ipynb` file located in the repository directory.
+    
+2.  **Run the Notebook:**  
+    Execute the cells in the notebook sequentially to see the output and explore the code examples.
+    
+* * *
+
+
+By following these steps, you'll be ready to explore the code examples provided in this repository and successfully run the `textbook_graph.ipynb` notebook.
 ## Contributing
 
 Contributions are welcome! To suggest improvements:
